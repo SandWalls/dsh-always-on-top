@@ -1,0 +1,4 @@
+- insert:
+    - id: always-on-top
+      name: dsh-always-on-top
+      config: {}
