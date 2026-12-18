@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "窗口置顶",
+    "description": "在输入框工具行加一颗「置顶」按钮（Windows）。点一下把 DeepSeek Harness 窗口钉在其它窗口上面，再点一下取消。按钮读的是窗口真实的 WS_EX_TOPMOST 状态，重启 DSH 后默认是关的。仅 Windows。"
+  }
+}
