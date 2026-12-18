@@ -1,0 +1,54 @@
+{
+  "name": "dsh-always-on-top",
+  "version": "1.0.0",
+  "description": "Adds an Always on top toggle to the DeepSeek Harness composer (Windows).",
+  "license": "MIT",
+  "author": "SandWalls",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SandWalls/dsh-always-on-top.git"
+  },
+  "homepage": "https://github.com/SandWalls/dsh-always-on-top#readme",
+  "bugs": {
+    "url": "https://github.com/SandWalls/dsh-always-on-top/issues"
+  },
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "topmost.ps1",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "always-on-top",
+    "window",
+    "windows"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
