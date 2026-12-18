@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Window always on top",
+    "description": "Adds an Always on top button to the composer tool row on Windows. Click it to keep the DeepSeek Harness window above other windows; click again to release. The button reads the window's real WS_EX_TOPMOST state, so a restarted DSH starts off. Windows only."
+  }
+}
